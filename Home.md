@@ -1,3 +1,2 @@
-Welcome to the Test2 wiki!
+Welcome to the sökVy wiki!
 
-This test is to test the powers of higherphilosophers
